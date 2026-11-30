@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "6.58.1",
+  "version": "6.59.1",
   "released": "2026-11-25",
-  "notes": "Fixed problem with reactivating operators.",
-  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.58.1.exe",
-  "sha256": "6f7b41cc403443a54b95197b2e12ca1a0015e3236f84cb126fab6faeeb56ef26",
-  "size": 55343440,
-  "signature": "74a3222d424682e936d1335956628b873b5514ab70210d64a0f235eec963e20668ee314ffa1cb1a09541361e481d70031f208dab9ae2952d801d1c34431c5106"
+  "notes": "Minor update and fixes",
+  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.59.1.exe",
+  "sha256": "32b9e1fb09f6e06a7c103133f69dc02bf0d13af30ecbff97c90c17bc6fa44d99",
+  "size": 55347380,
+  "signature": "a52b87b6f430fb3eb1681eec21112ee4b87bdbb77d2bc6d611338e19bf38ff8089027b442c1c427387c74af29aaba34426e736e30249661645ed77402d6c7c0f"
 }
