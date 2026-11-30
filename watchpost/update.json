@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "6.30.1",
-  "released": "2026-11-23",
-  "notes": "Fixed some minor bugs and updates.",
-  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.30.1.exe",
-  "sha256": "6ca58e7005bf4b6314b107d40fec5f5e099a470f19cc164f49252126e6770734",
-  "size": 54988759,
-  "signature": "4c519dfc48c0724698caf14c77531a9e96d5a33c9152d180fb6619e95e432a640df05d26459f34d54a204caa19de2fd4f506e8164d9f0dbaafafbbe2aecc000f"
+  "version": "6.58.0",
+  "released": "2026-11-25",
+  "notes": "Small updates added and Shift roster fixed and updated.",
+  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.58.0.exe",
+  "sha256": "43d5057590c0de0659e98a242fff51e16b1ac56a0ec1c9e841c440f43365dcd6",
+  "size": 55341975,
+  "signature": "67ee752386f4483de0129764a4f24099912076dda143d42e5c4c631db90f95c683a13463b0303369aad782997a16bb261f1fd623991e1f55a60fa96b1ecb730c"
 }
