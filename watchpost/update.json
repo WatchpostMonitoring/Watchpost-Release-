@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "6.59.1",
+  "version": "6.59.2",
   "released": "2026-11-25",
-  "notes": "Minor update and fixes",
-  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.59.1.exe",
-  "sha256": "32b9e1fb09f6e06a7c103133f69dc02bf0d13af30ecbff97c90c17bc6fa44d99",
-  "size": 55347380,
-  "signature": "a52b87b6f430fb3eb1681eec21112ee4b87bdbb77d2bc6d611338e19bf38ff8089027b442c1c427387c74af29aaba34426e736e30249661645ed77402d6c7c0f"
+  "notes": "Fixed crash where Watchpost doesnt want to open.",
+  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.59.2.exe",
+  "sha256": "fd17d3ec975dd5f6fd55538a4c05e714cd8ad187df5c62fd331cb3c520cd5469",
+  "size": 55350913,
+  "signature": "d00674b4f337ef1c9f0ab29a3b548a4c7b171e02f422d3a4dc0ef95950867dc87e9fc3a6777c9e0fae3a359af353f89f5a1b006145ede2a7351dee6eb6d19708"
 }
