@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "6.58.0",
+  "version": "6.58.1",
   "released": "2026-11-25",
-  "notes": "Small updates added and Shift roster fixed and updated.",
-  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.58.0.exe",
-  "sha256": "43d5057590c0de0659e98a242fff51e16b1ac56a0ec1c9e841c440f43365dcd6",
-  "size": 55341975,
-  "signature": "67ee752386f4483de0129764a4f24099912076dda143d42e5c4c631db90f95c683a13463b0303369aad782997a16bb261f1fd623991e1f55a60fa96b1ecb730c"
+  "notes": "Fixed problem with reactivating operators.",
+  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.58.1.exe",
+  "sha256": "6f7b41cc403443a54b95197b2e12ca1a0015e3236f84cb126fab6faeeb56ef26",
+  "size": 55343440,
+  "signature": "74a3222d424682e936d1335956628b873b5514ab70210d64a0f235eec963e20668ee314ffa1cb1a09541361e481d70031f208dab9ae2952d801d1c34431c5106"
 }
