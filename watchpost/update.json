@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "6.59.2",
+  "version": "6.60.0",
   "released": "2026-11-25",
-  "notes": "Fixed crash where Watchpost doesnt want to open.",
-  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.59.2.exe",
-  "sha256": "fd17d3ec975dd5f6fd55538a4c05e714cd8ad187df5c62fd331cb3c520cd5469",
-  "size": 55350913,
-  "signature": "d00674b4f337ef1c9f0ab29a3b548a4c7b171e02f422d3a4dc0ef95950867dc87e9fc3a6777c9e0fae3a359af353f89f5a1b006145ede2a7351dee6eb6d19708"
+  "notes": "Admins can now design exactly what operators see and can do. Under Set up > Who sees what, a live preview shows the operator's screen: remove items with the x and add them back with the +. New switches control logging incidents, adding photos, dispatching and logging contacts, and switched-off items are blocked as well as hidden.",
+  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.60.0.exe",
+  "sha256": "31bf9c335a86367ff9c0dcb7184d08c2ca5133d30498b9d6d15eeecd71c727f8",
+  "size": 55354635,
+  "signature": "c6cc4ec48915206763a6ec6e912f7e96ea33b204dc672bff07f5f346ccbc5fb8144b9c8934e485996f6936bd8b24660c97594132c9c6ee38130ae7009116240f"
 }
