@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "6.60.0",
+  "version": "7.2.0",
   "released": "2026-11-25",
-  "notes": "Admins can now design exactly what operators see and can do. Under Set up > Who sees what, a live preview shows the operator's screen: remove items with the x and add them back with the +. New switches control logging incidents, adding photos, dispatching and logging contacts, and switched-off items are blocked as well as hidden.",
-  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-6.60.0.exe",
-  "sha256": "31bf9c335a86367ff9c0dcb7184d08c2ca5133d30498b9d6d15eeecd71c727f8",
-  "size": 55354635,
-  "signature": "c6cc4ec48915206763a6ec6e912f7e96ea33b204dc672bff07f5f346ccbc5fb8144b9c8934e485996f6936bd8b24660c97594132c9c6ee38130ae7009116240f"
+  "notes": "Watchpost 7.2 completes the server edition: servers update from inside the program, and control-room PCs and wall screens follow automatically.",
+  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-7.2.0.exe",
+  "sha256": "685c4b800a63c362702c99a5f89de46e7e517a8a5306025b3f8baa773edf5f5a",
+  "size": 55371496,
+  "signature": "cdd8a87b94a2afe905911429ac2b5100ede28f4ebfe98fc26aeb20658c23ec3f6dd9e7abd36ab105849a37b5e07fb07aee895d3ab9b1fea2c5529514dd3a7e0c"
 }
