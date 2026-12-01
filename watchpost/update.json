@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.3.0",
+  "version": "7.3.1",
   "released": "2026-11-25",
-  "notes": "Log a problem from the program itself",
-  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-7.3.0.exe",
-  "sha256": "3dee5d73fe0a63120fde3276f3578b07e75ed26dd2b702954f9f973d1e3550b6",
-  "size": 55378953,
-  "signature": "ee7862038c240d9c2d63756f3b1a5991161417fecb6232e93c633cb811b1b792e0fa36d60e372f6b7c2e72806f00fd4bd065e12c7e451bb1d70556bb70538502"
+  "notes": "Fixed the S.ivms_state is not a function crash when opening the camera screen",
+  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-7.3.1.exe",
+  "sha256": "57494c7de7c316fc38f07fbc1139e28a0379ec2b3bc3b6fd71453ccda8719055",
+  "size": 55377792,
+  "signature": "84fac33a16f673d136d942cbcd698849df6c2ff1c4eb3d3bc8135cef090dd3f9d005747c7f01cd4d059b68de62a249e776d7ab88e8b7d34ca95d6bdb6b5c8c0a"
 }
