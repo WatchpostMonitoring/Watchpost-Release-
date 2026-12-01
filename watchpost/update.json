@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.2.0",
+  "version": "7.3.0",
   "released": "2026-11-25",
-  "notes": "Watchpost 7.2 completes the server edition: servers update from inside the program, and control-room PCs and wall screens follow automatically.",
-  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-7.2.0.exe",
-  "sha256": "685c4b800a63c362702c99a5f89de46e7e517a8a5306025b3f8baa773edf5f5a",
-  "size": 55371496,
-  "signature": "cdd8a87b94a2afe905911429ac2b5100ede28f4ebfe98fc26aeb20658c23ec3f6dd9e7abd36ab105849a37b5e07fb07aee895d3ab9b1fea2c5529514dd3a7e0c"
+  "notes": "Log a problem from the program itself",
+  "installer_url": "https://watchpostmonitoring.github.io/Watchpost-Release-/watchpost/Watchpost-Setup-7.3.0.exe",
+  "sha256": "3dee5d73fe0a63120fde3276f3578b07e75ed26dd2b702954f9f973d1e3550b6",
+  "size": 55378953,
+  "signature": "ee7862038c240d9c2d63756f3b1a5991161417fecb6232e93c633cb811b1b792e0fa36d60e372f6b7c2e72806f00fd4bd065e12c7e451bb1d70556bb70538502"
 }
