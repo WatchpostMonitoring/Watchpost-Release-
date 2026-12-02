@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.5.0",
+  "version": "7.6.1",
   "released": "2026-12-02",
-  "notes": "One PIN for all computers, admins included. Set it once in My settings, then pick your name and type the PIN on any control-room computer. It works only on the control-room network and locks for 15 minutes after five wrong tries.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.5.0.exe",
-  "sha256": "9123e4f74b5d4ff54f3caf6fa748eed47164ba1adae67c8a08fc555166eeb7c5",
-  "size": 55396222,
-  "signature": "1e0d80315c9c2d67dbb77db0ddc6acabb5046c5eb3982fdb4c07de64afc9e8112fd402a69d37198d1fcbebc6b6623dfabdc897fb5a8409f38695e1574612960a"
+  "notes": "Patrols pop up in a random order. Which site comes first changes every time, and existing patrols are now random too.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.6.1.exe",
+  "sha256": "e91cf0f4849ae6bb49b7784482cd476d806cf4f3aa320aedfe0b4e9237c3d155",
+  "size": 55410370,
+  "signature": "bfe2b037cfe4afa08495c1e2467ad0ebef35efba39dba9915a2f31e2a2e696b2dde1de12b0dd74762e2bb1caff2c409fd6b678c756500e4142ab1b6ee7cfa408"
 }
