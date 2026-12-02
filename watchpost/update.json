@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.3.2",
-  "released": "2026-12-01",
-  "notes": "Watchpost now has its own home at watchpostmonitoring.co.za. Updates come from there, Report a problem opens the new support page, and our email is now info@watchpostmonitoring.co.za.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.3.2.exe",
-  "sha256": "f3b4dbcb0971bc3c93e53a28315da5ebc66652a80943a84c4addeebbb53c8f4d",
-  "size": 55377933,
-  "signature": "89b2502a76de2aff3065f67b39f53c683b95e9b9ff4d1664a650ff8c0e458f91b98325912c2b5dbfe01a3e5b1d97432a120dade6766d6feb72bd52c8a3fb8609"
+  "version": "7.5.0",
+  "released": "2026-12-02",
+  "notes": "One PIN for all computers, admins included. Set it once in My settings, then pick your name and type the PIN on any control-room computer. It works only on the control-room network and locks for 15 minutes after five wrong tries.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.5.0.exe",
+  "sha256": "9123e4f74b5d4ff54f3caf6fa748eed47164ba1adae67c8a08fc555166eeb7c5",
+  "size": 55396222,
+  "signature": "1e0d80315c9c2d67dbb77db0ddc6acabb5046c5eb3982fdb4c07de64afc9e8112fd402a69d37198d1fcbebc6b6623dfabdc897fb5a8409f38695e1574612960a"
 }
