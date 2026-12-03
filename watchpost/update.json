@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.6.1",
+  "version": "7.6.2",
   "released": "2026-12-02",
-  "notes": "Patrols pop up in a random order. Which site comes first changes every time, and existing patrols are now random too.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.6.1.exe",
-  "sha256": "e91cf0f4849ae6bb49b7784482cd476d806cf4f3aa320aedfe0b4e9237c3d155",
-  "size": 55410370,
-  "signature": "bfe2b037cfe4afa08495c1e2467ad0ebef35efba39dba9915a2f31e2a2e696b2dde1de12b0dd74762e2bb1caff2c409fd6b678c756500e4142ab1b6ee7cfa408"
+  "notes": "The start-of-shift checklist now appears in the Drift look as well as Classic.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.6.2.exe",
+  "sha256": "edb7ea638e21fff82e335924f1e1398abe96d63721e447ca97da28bc34549880",
+  "size": 55409422,
+  "signature": "56f234df66ed88f734efefdc87c7926bd65a142c4a6a9cbe0960540ba8045aa0d0ba291a8aa9a62fef419a75c51a35491b456f8a645b3f5ec359f4a7e1d9cb04"
 }
