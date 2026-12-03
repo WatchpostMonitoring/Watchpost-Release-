@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.11.0",
+  "version": "7.11.1",
   "released": "2026-12-03",
-  "notes": "Free trial edition. A public trial installer that starts a 30-day trial on first run. The person enters name, company, email and phone, and the trial is tied to their computer.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.11.0.exe",
-  "sha256": "f1e2f9dd92be1984dfd5f2751ea09aa7ac7266923373a86c055cd2ec71bbad60",
-  "size": 55432669,
-  "signature": "945ac85734970ee186571c497cb3675c46ab21e3b008cd89447dbe8775fd74bf2161e4b039ef84e939afd8437b06d9ab0895397ef5fa60dfa1ab921f8dbf1905"
+  "notes": "Extra computers are listed on the main PC. Admin, then About & licence, shows each connected computer, and you can remove one to free its place on the licence.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.11.1.exe",
+  "sha256": "4304a36bf25b8917e44bddc010060da34f4e1f10be54cf0e8a0d7841333f716a",
+  "size": 55437101,
+  "signature": "443c03633c0195dc2b65df007933ba761d86c93a79637f5791a1bd8aa63160dc293c1e1b8cdb76d308f87b0c1b6fd377a50f3a6e7f6dc573746a5c9226fc1d08"
 }
