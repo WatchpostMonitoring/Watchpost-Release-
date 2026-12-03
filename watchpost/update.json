@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.10.0",
-  "released": "2026-12-02",
-  "notes": "Watchpost icon next to the clock, and Windows pop-up notifications for patrols, critical and high incidents, and watch-list hits.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.10.0.exe",
-  "sha256": "ac64016fed14aa03c300789cb9c40524f4a0d74a53193ff8f134d30592c28f5c",
-  "size": 55422918,
-  "signature": "12c801b8a0440cb29d14e26f7db2b2a8afe2ce11fb082f014572250f6195544b4f683891bcc7415c042ded6f16aab8954ab7f675c8e50c3f5e41d864a3d31e03"
+  "version": "7.11.0",
+  "released": "2026-12-03",
+  "notes": "Free trial edition. A public trial installer that starts a 30-day trial on first run. The person enters name, company, email and phone, and the trial is tied to their computer.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.11.0.exe",
+  "sha256": "f1e2f9dd92be1984dfd5f2751ea09aa7ac7266923373a86c055cd2ec71bbad60",
+  "size": 55432669,
+  "signature": "945ac85734970ee186571c497cb3675c46ab21e3b008cd89447dbe8775fd74bf2161e4b039ef84e939afd8437b06d9ab0895397ef5fa60dfa1ab921f8dbf1905"
 }
