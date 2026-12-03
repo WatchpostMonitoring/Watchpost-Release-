@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.6.3",
+  "version": "7.10.0",
   "released": "2026-12-02",
-  "notes": "PDF reports and exports now work in the Watchpost window. A Save box lets you choose where the file goes, and the folder opens with the file selected.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.6.3.exe",
-  "sha256": "b6f4cf97e2f62b0323d7f0fa83cb71489460c8518ef607228b669d507cd5e462",
-  "size": 55411172,
-  "signature": "5bccb0c28ac818a2e5a7b8eb90b61414ba364c56e980d7b43d2733604d4745052d3d41eb766f92e86352f64f6b76932021473cec2879a8ca943e4573c10ba805"
+  "notes": "Watchpost icon next to the clock, and Windows pop-up notifications for patrols, critical and high incidents, and watch-list hits.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.10.0.exe",
+  "sha256": "ac64016fed14aa03c300789cb9c40524f4a0d74a53193ff8f134d30592c28f5c",
+  "size": 55422918,
+  "signature": "12c801b8a0440cb29d14e26f7db2b2a8afe2ce11fb082f014572250f6195544b4f683891bcc7415c042ded6f16aab8954ab7f675c8e50c3f5e41d864a3d31e03"
 }
