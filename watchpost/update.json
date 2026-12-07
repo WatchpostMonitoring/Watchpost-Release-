@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.12.0",
+  "version": "7.13.0",
   "released": "2026-12-07",
-  "notes": "Admin, then Audit log now has search, a kind of activity filter, a date range, entries grouped by day, and a Show older entries button. Download CSV saves exactly what is on screen.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.12.0.exe",
-  "sha256": "4908e1d351989c20bfc98b7a5d97798ab4f401095bb2518f0be9e2822d335c98",
-  "size": 55451406,
-  "signature": "1833dd2641d206c4a03f994c2f5b5436c3b7d562173eff29619badd7cf15d92f232792d6fac06dec74a6cdc956a7b7628268b4372a3700c39cf2cd6fd5aafd04"
+  "notes": "Changed the UI and made some minor improvements and fixes",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.13.0.exe",
+  "sha256": "8a8f1bf2f0e3abc7a97a45aee0f4eca63f6c1cfe60da08c5628393d09e7a672e",
+  "size": 55453682,
+  "signature": "8bc62118518266799e5f139412a329364f2eabea105c8c28ae3a78d23e0e465034337ab42316f5317eff40d3a62d908eb60d54370c2e846669f94961daf2040e"
 }
