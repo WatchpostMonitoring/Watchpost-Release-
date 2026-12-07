@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.15.2",
+  "version": "7.15.3",
   "released": "2026-12-07",
-  "notes": "you can now give a camera its real-world coordinates so it shows on every map. Several cameras on the same spot show as one marker that opens out.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.15.2.exe",
-  "sha256": "51d4e079ca08e9f910f790d1a408843829c56f046c34195d74813c53263b1089",
-  "size": 55507600,
-  "signature": "8eabe7366cdfa92d17d9b568080825ad890c35aeb01521c7f617a3ccac78425cfd8facb97663b5a83d2f39ebd051dd42c50490cf5a63902ee46a92d7f5989e0a"
+  "notes": "Fixed some issues on the map",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.15.3.exe",
+  "sha256": "f926fdca6f49572e4971bb94a557648dcbb258ad510eb0248d58dfea0e10a8ea",
+  "size": 55509887,
+  "signature": "9ebb53d1a3c4326d29d12bb7d6230a4c3448950e22d3d6748618b453b95675d16d1211d7325c161a080d1ab6f466847f2c4fcac322c81419ebd8eafb8c0fe906"
 }
