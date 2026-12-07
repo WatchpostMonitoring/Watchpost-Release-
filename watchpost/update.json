@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.13.0",
+  "version": "7.14.0",
   "released": "2026-12-07",
-  "notes": "Maps update.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.13.0.exe",
-  "sha256": "8ad384f248c5d5dc141f8a818ccd4e9527634098bf1744582f26fb8967c30427",
-  "size": 55462728,
-  "signature": "42e344cec02e23b9ac9efb7cf280fca222c96e6d565cafe4d00ffba73988bf8a87ddda4ac8f46d43512b3cc63d77ae6979da60b43f497b0a9a5b1ff43cc80c01"
+  "notes": "Vehicle maps has updated and some minor fixes.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.14.0.exe",
+  "sha256": "fdef3205a107ac20aa6a88c5ce77adefb8e636af7bb9acde884adee5ba717cad",
+  "size": 55473389,
+  "signature": "bb43a59eb486b3be375258dae1133256def75ea998798ae58a4800bcdf9139f1b522eac9492cdf3bb4c4161f1511c0d9366db049523610d0c962c4ce27b00f09"
 }
