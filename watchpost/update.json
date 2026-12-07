@@ -2,9 +2,9 @@
   "product": "Watchpost",
   "version": "7.13.0",
   "released": "2026-12-07",
-  "notes": "Changed the UI and made some minor improvements and fixes",
+  "notes": "Maps update.",
   "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.13.0.exe",
-  "sha256": "8a8f1bf2f0e3abc7a97a45aee0f4eca63f6c1cfe60da08c5628393d09e7a672e",
-  "size": 55453682,
-  "signature": "8bc62118518266799e5f139412a329364f2eabea105c8c28ae3a78d23e0e465034337ab42316f5317eff40d3a62d908eb60d54370c2e846669f94961daf2040e"
+  "sha256": "8ad384f248c5d5dc141f8a818ccd4e9527634098bf1744582f26fb8967c30427",
+  "size": 55462728,
+  "signature": "42e344cec02e23b9ac9efb7cf280fca222c96e6d565cafe4d00ffba73988bf8a87ddda4ac8f46d43512b3cc63d77ae6979da60b43f497b0a9a5b1ff43cc80c01"
 }
