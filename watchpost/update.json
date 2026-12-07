@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.14.1",
+  "version": "7.15.1",
   "released": "2026-12-07",
-  "notes": "Site maps fixed",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.14.1.exe",
-  "sha256": "2f9f64cefc1f7c378b37247c595564c0740dd5750f29699c9535c75e85e7945d",
-  "size": 55472911,
-  "signature": "fe9d3954702796a0518a60c54ca7b8c2f32489b3425ce402252826afcc28bb2c83cf61457fc295a9004af59c71f194d69af55e81fb7160235f07fdb3b1863d08"
+  "notes": "Updates to admin settings and fixes to site maps",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.15.1.exe",
+  "sha256": "401a7dae9b0d5be8051deb73b548ca2635bb39211374bd758d17c8918124778f",
+  "size": 55507286,
+  "signature": "b215aa8f3fc1343e98bf42d546e41a5a5f8204d773daac7cf3dc60d4def74f831b350a74f00b8a5d50db1d43449272ab4cf7514b61127c02104d18f1622cd007"
 }
