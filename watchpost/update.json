@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.18.3",
+  "version": "7.19.0",
   "released": "2026-12-08",
-  "notes": "fixed problem with not loging in.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.18.3.exe",
-  "sha256": "c766e9f7a1bfdee8553a97c43be52d4641e96910069e8d0d8d80a47179538c15",
-  "size": 55528886,
-  "signature": "c1bce077c8b13a89140816200c9a99eaef243c4d3f138074e42865b797ced23e883805aa2f001655d8df297d5f6d68482a3881e425f0f6c188c2b1631dec7408"
+  "notes": "Screen built into the program",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.19.0.exe",
+  "sha256": "7bc7d55b776e21a2f6cb54f89ea1d4041a54b98f3570383c0522d8671ff81129",
+  "size": 55531430,
+  "signature": "80db09b57542f975cac6b71a551762cbc16dfdafa5517cf3849b7af06ba9563e61a578b89c7f41c7681e61096e822a86337e5ab78755b050fe14b74661489506"
 }
