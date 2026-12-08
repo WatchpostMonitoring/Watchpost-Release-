@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.20.0",
+  "version": "7.20.1",
   "released": "2026-12-08",
-  "notes": "Minor error Fixes.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.20.0.exe",
-  "sha256": "60ec9d71b379f2f20567de8b1ae6e056c05b29c57a6308e4ee2d9c16d03d642d",
-  "size": 55533811,
-  "signature": "08d8e94e417ff35f6687be3a56b89470dcd4c225c3eeaaa4acb76ef42498b44db5a48235782b73103a9d4bb353bbe5c4405f2f3ac641a0cb0a4cf7476b53e006"
+  "notes": "Drawing a site's boundary is easier: admins pick the site in the new Draw a site's boundary list at the top of the Map. The iVMS-4200 button has been removed from the Cameras window; camera pictures while logging stay. The footage note fields on an incident are now called Footage: camera / channel and Footage: time range.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.20.1.exe",
+  "sha256": "4de951d6b9c4e29865fcaf85696bd55ea7ec63ae5ba8e82326ba93b0cb27ae16",
+  "size": 55531806,
+  "signature": "b43e2369d9651e4a6932dfdafa0e02da2f481065e40f4915a9da0180ff6ff2994ea803a244a1fd4f5adb180b4a3906a2aac7ea591ba609583f609376a2dac306"
 }
