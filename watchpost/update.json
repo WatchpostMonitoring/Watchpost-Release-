@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.20.1",
+  "version": "7.21.0",
   "released": "2026-12-08",
-  "notes": "Drawing a site's boundary is easier: admins pick the site in the new Draw a site's boundary list at the top of the Map. The iVMS-4200 button has been removed from the Cameras window; camera pictures while logging stay. The footage note fields on an incident are now called Footage: camera / channel and Footage: time range.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.20.1.exe",
-  "sha256": "4de951d6b9c4e29865fcaf85696bd55ea7ec63ae5ba8e82326ba93b0cb27ae16",
-  "size": 55531806,
-  "signature": "b43e2369d9651e4a6932dfdafa0e02da2f481065e40f4915a9da0180ff6ff2994ea803a244a1fd4f5adb180b4a3906a2aac7ea591ba609583f609376a2dac306"
+  "notes": "Never miss a renewal: Team, Renewals now has PSIRA registration, driver's licence, PrDP, firearm competency, first aid and vehicle licence disc, each with its own warning time, and admins and supervisors get a reminder at the top of the screen and a daily Windows notification. Watchpost can now also send emails from your own mailbox (Admin, Setup, Email): a daily renewals summary, urgent incident alerts, end-of-shift summaries and month-end Occurrence Book reports to each client, with a log of every email sent.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.21.0.exe",
+  "sha256": "b4e5ba9502cb50cc574ec1a9be568cd702066d465bd72ec5ed15a15309f3ef05",
+  "size": 55561546,
+  "signature": "2835e0462b53410e9ab696dd5f537c32b9e3105bb4de0eff477c3239bc829f84f0458e29212fe5db545f696b613373a8dc5c70dad4855ab656c92a4bc4af860b"
 }
