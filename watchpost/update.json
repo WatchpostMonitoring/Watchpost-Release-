@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.17.1",
+  "version": "7.18.0",
   "released": "2026-12-08",
-  "notes": "We keep making improvemnst to give you the best version we possibly can.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.17.1.exe",
-  "sha256": "1da7218bdacc6ce83d149b3b9a45ae81887834fac8dbcc0f3328aca5089278b4",
-  "size": 55526271,
-  "signature": "3f44e47412c2c63963df8ea5d1d9e4a28a8d6160b46ada38110f8e20e0b01436d1fb0674ec57c82f643bcf0f512f79dff3a3a475d61e0abc40c262d6c4339304"
+  "notes": "We keep making improvements to give you the best version we possibly can.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.18.0.exe",
+  "sha256": "480fae42b3c645ef17e61c65f66ae5302e093d6be2be7d9f801905d5153f10ed",
+  "size": 55529535,
+  "signature": "20b7c14ebc8304f1075105d07ca56da2e668dd391012cd9fc8d62c469342a245ca6260b1a5592bf3b183ed21a5abb168c5368a48f064b43162ac9a3cebccc409"
 }
