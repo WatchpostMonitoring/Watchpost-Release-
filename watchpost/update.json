@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.21.0",
+  "version": "7.21.1",
   "released": "2026-12-08",
-  "notes": "Never miss a renewal: Team, Renewals now has PSIRA registration, driver's licence, PrDP, firearm competency, first aid and vehicle licence disc, each with its own warning time, and admins and supervisors get a reminder at the top of the screen and a daily Windows notification. Watchpost can now also send emails from your own mailbox (Admin, Setup, Email): a daily renewals summary, urgent incident alerts, end-of-shift summaries and month-end Occurrence Book reports to each client, with a log of every email sent.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.21.0.exe",
-  "sha256": "b4e5ba9502cb50cc574ec1a9be568cd702066d465bd72ec5ed15a15309f3ef05",
-  "size": 55561546,
-  "signature": "2835e0462b53410e9ab696dd5f537c32b9e3105bb4de0eff477c3239bc829f84f0458e29212fe5db545f696b613373a8dc5c70dad4855ab656c92a4bc4af860b"
+  "notes": "Never miss a renewal: Team, Renewals now has PSIRA registration, driver's licence, PrDP, firearm competency, first aid and vehicle licence disc, each with its own warning time, and admins and supervisors get a reminder at the top of the screen and a daily Windows notification. Watchpost can now also send emails from your own mailbox (Admin, Setup, Email): a daily renewals summary, urgent incident alerts, end-of-shift summaries and month-end Occurrence Book reports to each client, with a log of every email sent. Licence renewals: after the end date there are 14 days of grace with a red reminder, then the add-on features switch off, and after 30 days Watchpost becomes read-only until the renewed licence is installed. Your records are never lost and can always be viewed and exported. The licence now goes by the date from the internet, checked a few times a day and on every update check, so a wrong PC clock is corrected.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.21.1.exe",
+  "sha256": "99d7a3756bf60168e77a493a46767759c04775c6a0a8ae351d61f1cfeba36adc",
+  "size": 55567480,
+  "signature": "8cc077236920ad372da4b9dd2b8654770d7577beb53e5891fdd78f49d8cff35442346e4a2ebfd24d34ced9bd3cb71a093500cf892e713dd1c2159bcf0e2fdd01"
 }
