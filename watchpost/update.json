@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.16.1",
+  "version": "7.16.2",
   "released": "2026-12-08",
-  "notes": "Photos pasted into incidents are now fixed.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.16.1.exe",
-  "sha256": "9e45cfffbdb6f1de540f18dd5dc1010e8181403ee06e9215e06f1a6be9316d60",
-  "size": 55519350,
-  "signature": "5d4b4c9346185f02360585f6ebb937c29391f895062a525a027b5a75ad75017931dcc57f4d8fdf23d1c070634d46ee727906deffffc5c1eba1662bcf71e9420e"
+  "notes": "Fixed the updating problem.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.16.2.exe",
+  "sha256": "a33e356979a4528abe336c65e769cf5d8d0c42a5059951138aac47f3f5718823",
+  "size": 55519654,
+  "signature": "1a9b3c83aab17ee5e549fb23fa8a5b46700b76b86ff8a031f03aed558fdd89df7603edf334837408e558031c7d037cce509b49ac943f2688aca81263055d2a0c"
 }
