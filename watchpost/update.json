@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.21.1",
-  "released": "2026-12-08",
-  "notes": "Never miss a renewal: Team, Renewals now has PSIRA registration, driver's licence, PrDP, firearm competency, first aid and vehicle licence disc, each with its own warning time, and admins and supervisors get a reminder at the top of the screen and a daily Windows notification. Watchpost can now also send emails from your own mailbox (Admin, Setup, Email): a daily renewals summary, urgent incident alerts, end-of-shift summaries and month-end Occurrence Book reports to each client, with a log of every email sent. Licence renewals: after the end date there are 14 days of grace with a red reminder, then the add-on features switch off, and after 30 days Watchpost becomes read-only until the renewed licence is installed. Your records are never lost and can always be viewed and exported. The licence now goes by the date from the internet, checked a few times a day and on every update check, so a wrong PC clock is corrected.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.21.1.exe",
-  "sha256": "99d7a3756bf60168e77a493a46767759c04775c6a0a8ae351d61f1cfeba36adc",
-  "size": 55567480,
-  "signature": "8cc077236920ad372da4b9dd2b8654770d7577beb53e5891fdd78f49d8cff35442346e4a2ebfd24d34ced9bd3cb71a093500cf892e713dd1c2159bcf0e2fdd01"
+  "version": "7.21.2",
+  "released": "2026-12-09",
+  "notes": "the red Server error (TypeError) message no longer appears, and the licence status works again.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.21.2.exe",
+  "sha256": "7c9684a16d0214a6dee21b9e7659a012c6d97fc7cf6dc814d09a7b5783392797",
+  "size": 55567266,
+  "signature": "07d15f5d99cd5aa347b1b13dd684cb0993fdea90b30b296a5a3c6a2bb7657a2d19076d7b25ce8deef224fc983a09a774c78dac160b77506f928f68072e0e2807"
 }
