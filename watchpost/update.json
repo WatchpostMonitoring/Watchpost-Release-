@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.21.2",
-  "released": "2026-12-09",
-  "notes": "the red Server error (TypeError) message no longer appears, and the licence status works again.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.21.2.exe",
-  "sha256": "7c9684a16d0214a6dee21b9e7659a012c6d97fc7cf6dc814d09a7b5783392797",
-  "size": 55567266,
-  "signature": "07d15f5d99cd5aa347b1b13dd684cb0993fdea90b30b296a5a3c6a2bb7657a2d19076d7b25ce8deef224fc983a09a774c78dac160b77506f928f68072e0e2807"
+  "version": "7.22.0",
+  "released": "2026-12-10",
+  "notes": "Fixed some minor updates.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.22.0.exe",
+  "sha256": "64893584efc29be3c9d2ef3fe509a63f53b98154892320fcce92575601490997",
+  "size": 55569339,
+  "signature": "ebb47ee45ec56d11a0b88f6b0dc76505a6955b2160d851822cb26890882b9e051db7787ee3f7a697f168d5fad0892a6fa97fb60df8dd2cd2a1ba336a09292d01"
 }
