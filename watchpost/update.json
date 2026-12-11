@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.22.1",
-  "released": "2026-12-10",
-  "notes": "fixed some bugs",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.22.1.exe",
-  "sha256": "ccb7dcfe84392d0e03293530a835e1c5cb07b4d4616d3db19c0d3b98e4715930",
-  "size": 55570848,
-  "signature": "a56622fbd3f28f54b02cc6e499494154c6eec9c19860a636020820cbe6b0252d9e3c641e8f34696a2a21ae2604e12d27413bda2d24a8533c73c5a040d035460b"
+  "version": "7.23.0",
+  "released": "2026-12-11",
+  "notes": "the site walk is redesigned so it's clear what to do. It has a big photo, a Where to next? list with arrows, and a small map underneath that follows you.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.23.0.exe",
+  "sha256": "f163db8879761e7af6b5d44b00594deea6152f223d9b35807536f234dd80b349",
+  "size": 55572049,
+  "signature": "59ba515213ff12fa6a45443fb63dfaa4ef5e175fd246a078326e465efec13249bd848a2728e29081e662c024d5271a18520e82fb5c7494389ccc5d688a308302"
 }
