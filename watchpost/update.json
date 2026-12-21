@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.28.0",
+  "version": "7.29.0",
   "released": "2026-12-21",
-  "notes": "New database tables for site instructions and check-ins are created automatically on start.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.28.0.exe",
-  "sha256": "e4f0dc539b157fb8546b7b207eb3b9336284af548c2a3477460ee7cfe18a674e",
-  "size": 55590171,
-  "signature": "808a036eba45a4fe9a8ccc17332c9f64b8f9ee0d2337bab6a6636e805bf9d6bb505a13aa5c323be1d93c55025d0347a3dbc7ad6a8c13722e95a4aa368abaf70e"
+  "notes": "Made some minor fixes to improve the use of our Program.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.29.0.exe",
+  "sha256": "0dd778c7e9bea3d6e0e5c7eaaf7b6d9aa984b68be216a550ab4d4149a4be30d0",
+  "size": 55593572,
+  "signature": "363388a9f917f91060cfa7a1ef9fccb34fa4843d61fd3321f9fcd1d93382cf5d2be669d139532cb8ae244defb5f3aaaafaa8c7dbcbc4efc8413a2cae87b12203"
 }
