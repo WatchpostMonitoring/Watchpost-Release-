@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.23.0",
-  "released": "2026-12-11",
-  "notes": "the site walk is redesigned so it's clear what to do. It has a big photo, a Where to next? list with arrows, and a small map underneath that follows you.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.23.0.exe",
-  "sha256": "f163db8879761e7af6b5d44b00594deea6152f223d9b35807536f234dd80b349",
-  "size": 55572049,
-  "signature": "59ba515213ff12fa6a45443fb63dfaa4ef5e175fd246a078326e465efec13249bd848a2728e29081e662c024d5271a18520e82fb5c7494389ccc5d688a308302"
+  "version": "7.24.0",
+  "released": "2026-12-21",
+  "notes": "Everyone who signs in sees what happened on the previous shift, even if nobody wrote a handover.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.24.0.exe",
+  "sha256": "586413d4ed9826e9b7247a11b8967045b615725296f4762476386ae9b7adb239",
+  "size": 55577153,
+  "signature": "3306aa3edff33f2f973f68fc2a14b5bb8f6d82cf14f09bd2cc765448193b934406e30af121f28a1b59b8289fd6b627021cf9dde18ea6a5704b56d663889b7600"
 }
