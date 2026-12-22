@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.29.0",
-  "released": "2026-12-21",
-  "notes": "Made some minor fixes to improve the use of our Program.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.29.0.exe",
-  "sha256": "0dd778c7e9bea3d6e0e5c7eaaf7b6d9aa984b68be216a550ab4d4149a4be30d0",
-  "size": 55593572,
-  "signature": "363388a9f917f91060cfa7a1ef9fccb34fa4843d61fd3321f9fcd1d93382cf5d2be669d139532cb8ae244defb5f3aaaafaa8c7dbcbc4efc8413a2cae87b12203"
+  "version": "7.29.1",
+  "released": "2026-12-22",
+  "notes": "Signing out and ending a shift work again",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.29.1.exe",
+  "sha256": "3f79b612061cc3f8ea0930491b8bcac1c98be799f4174e4a0961e7b3138bf1e3",
+  "size": 55592486,
+  "signature": "6d2c8e44657380ec59b8f34f116d72ce1c21ecf4c744fdaceb963c59d11d40e4923dc3490801b4e076293c6780ca8703155528034fded80c294f64dd14028d0c"
 }
