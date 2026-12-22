@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.29.2",
+  "version": "7.30.0",
   "released": "2026-12-22",
-  "notes": "Pop-up windows no longer get covered by the Occurrence Book site tabs",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.29.2.exe",
-  "sha256": "10a6023959e62bacb4124b0f1238f743b2b1f73fda1ac4ce98217c325e790f12",
-  "size": 55594343,
-  "signature": "638dff76f3bb2c271214998397b806dc14319101895d281d9a90f4e81bf626a9caeaa300777141c74767ea0dc9daa66f331a133cf98d9f3ef10f34722d93e207"
+  "notes": "Faster loading of the program.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.30.0.exe",
+  "sha256": "e46d7e93d0c18bb9bc65792506b58703d496e4720a8de9b678d36cc7dfbc1a80",
+  "size": 45697382,
+  "signature": "98b8bd54e731593521a3aa1f111132dfa05d683f59ccc255981d826c51ccef023b0694e0359947b0473749ed21ee98773fa76c0389d241d3d66b99ed34a4d30c"
 }
