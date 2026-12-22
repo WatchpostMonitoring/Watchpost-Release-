@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.29.1",
+  "version": "7.29.2",
   "released": "2026-12-22",
-  "notes": "Signing out and ending a shift work again",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.29.1.exe",
-  "sha256": "3f79b612061cc3f8ea0930491b8bcac1c98be799f4174e4a0961e7b3138bf1e3",
-  "size": 55592486,
-  "signature": "6d2c8e44657380ec59b8f34f116d72ce1c21ecf4c744fdaceb963c59d11d40e4923dc3490801b4e076293c6780ca8703155528034fded80c294f64dd14028d0c"
+  "notes": "Pop-up windows no longer get covered by the Occurrence Book site tabs",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.29.2.exe",
+  "sha256": "10a6023959e62bacb4124b0f1238f743b2b1f73fda1ac4ce98217c325e790f12",
+  "size": 55594343,
+  "signature": "638dff76f3bb2c271214998397b806dc14319101895d281d9a90f4e81bf626a9caeaa300777141c74767ea0dc9daa66f331a133cf98d9f3ef10f34722d93e207"
 }
