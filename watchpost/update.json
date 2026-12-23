@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.30.2",
+  "version": "7.38.0",
   "released": "2026-12-23",
-  "notes": "Fixed: Watchpost could open with a blank window and stay blank. It now notices this, repairs its window and opens again by itself. You may need to sign in again on that computer. Your incidents and settings are not affected.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.30.2.exe",
-  "sha256": "318c912856cdcf2deb1c273b3d8b17e0bb4a328c3804354a674355d7f4a9da5b",
-  "size": 45716052,
-  "signature": "10db7bfcbe9db23cfe0f4ded1438398e97e23ffe9827cd2a6b98bb278a55c188b8013dcc5f84d5d134bfe503c1c99002305bd92fd2217864bfb027b78e16a50b"
+  "notes": "Careful updates: update one pilot computer first, and go back automatically if a new version doesn't start. Both are off until switched on",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.38.0.exe",
+  "sha256": "aaa9848e514db6da4943e33374eb6a1f6b8c006f1cbaf9539f9404656b910325",
+  "size": 45802307,
+  "signature": "6e3969bb0167328f40045f9721667ca82643dde744a86c466806e662374e1b9edd0037c0ca41cd748a9fa2cfc3a62a91b0aaccb3a3639b3b924264fce082c80f"
 }
