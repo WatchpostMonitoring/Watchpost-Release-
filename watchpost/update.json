@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.30.0",
-  "released": "2026-12-22",
-  "notes": "Faster loading of the program.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.30.0.exe",
-  "sha256": "e46d7e93d0c18bb9bc65792506b58703d496e4720a8de9b678d36cc7dfbc1a80",
-  "size": 45697382,
-  "signature": "98b8bd54e731593521a3aa1f111132dfa05d683f59ccc255981d826c51ccef023b0694e0359947b0473749ed21ee98773fa76c0389d241d3d66b99ed34a4d30c"
+  "version": "7.30.1",
+  "released": "2026-12-23",
+  "notes": "Fixed: a control-room PC could close by itself without any message. The link between a control-room PC and the main PC is now more reliable. If Watchpost ever closes by itself, the log now records why.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.30.1.exe",
+  "sha256": "9f5a9746e0444f06a350b5a74f1759f0f66398446ad31396731187bc6700cadf",
+  "size": 45705066,
+  "signature": "2e594c101fba67e62772207c05472d426bec0d929bd829c925eb7fe9d6d3b4268a491c90df3c635cd56ba057521ba63931c36fc2a78bb75764de9522a100c10d"
 }
