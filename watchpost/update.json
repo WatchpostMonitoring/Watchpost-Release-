@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.30.1",
+  "version": "7.30.2",
   "released": "2026-12-23",
-  "notes": "Fixed: a control-room PC could close by itself without any message. The link between a control-room PC and the main PC is now more reliable. If Watchpost ever closes by itself, the log now records why.",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.30.1.exe",
-  "sha256": "9f5a9746e0444f06a350b5a74f1759f0f66398446ad31396731187bc6700cadf",
-  "size": 45705066,
-  "signature": "2e594c101fba67e62772207c05472d426bec0d929bd829c925eb7fe9d6d3b4268a491c90df3c635cd56ba057521ba63931c36fc2a78bb75764de9522a100c10d"
+  "notes": "Fixed: Watchpost could open with a blank window and stay blank. It now notices this, repairs its window and opens again by itself. You may need to sign in again on that computer. Your incidents and settings are not affected.",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.30.2.exe",
+  "sha256": "318c912856cdcf2deb1c273b3d8b17e0bb4a328c3804354a674355d7f4a9da5b",
+  "size": 45716052,
+  "signature": "10db7bfcbe9db23cfe0f4ded1438398e97e23ffe9827cd2a6b98bb278a55c188b8013dcc5f84d5d134bfe503c1c99002305bd92fd2217864bfb027b78e16a50b"
 }
