@@ -1,10 +1,10 @@
 {
   "product": "Watchpost",
-  "version": "7.38.0",
+  "version": "7.39.0",
   "released": "2026-12-23",
-  "notes": "Careful updates: update one pilot computer first, and go back automatically if a new version doesn't start. Both are off until switched on",
-  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.38.0.exe",
-  "sha256": "aaa9848e514db6da4943e33374eb6a1f6b8c006f1cbaf9539f9404656b910325",
-  "size": 45802307,
-  "signature": "6e3969bb0167328f40045f9721667ca82643dde744a86c466806e662374e1b9edd0037c0ca41cd748a9fa2cfc3a62a91b0aaccb3a3639b3b924264fce082c80f"
+  "notes": "fixed the popout window",
+  "installer_url": "https://www.watchpostmonitoring.co.za/updates/Watchpost-Setup-7.39.0.exe",
+  "sha256": "63e4bf8ebd78f1606c97b4ca573887f946a293ffde700b50baa1c25d8acd02a3",
+  "size": 45799135,
+  "signature": "f2495dad90e2b8a727c5337a53916fbbf3d31864a8427d097cdf9ba5a1c53e2918765c513fa94d9c482e3c6601cd196b40ec3d949b07364b6bb548d17078e106"
 }
